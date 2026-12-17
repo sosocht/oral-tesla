@@ -1,0 +1,135 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tesla : textes de l'oral</title>
+<style>
+html,body{margin:0;height:100%;background:#1c1c1e;color:#d6d2c9;color-scheme:dark}
+main{display:flex;height:100vh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory}
+section{flex:0 0 100vw;height:100vh;overflow-y:auto;scroll-snap-align:start;box-sizing:border-box;padding:6vh 6vw}
+article{max-width:34em;margin:0 auto;font:400 var(--fs,clamp(40px,4vw,64px))/1.5 Charter,"Iowan Old Style","Palatino Linotype",Georgia,serif}
+h1{font:700 1.5em/1.2 Charter,"Iowan Old Style",Georgia,serif;margin:0 0 .7em}
+p{margin:0 0 1em}
+b{font-weight:700}
+article{outline:none;caret-color:#d6d2c9}
+img.slide{display:block;width:100%;max-width:34em;margin:1.5em auto 6vh;border-radius:8px;user-select:none;-webkit-user-select:none}
+::selection{background:#4a4a52}
+p{position:relative}
+.btn{position:absolute;left:-2.4em;top:.25em;width:1.9em;height:1.9em;display:flex;align-items:center;justify-content:center;font:600 .5em/1 system-ui,sans-serif;color:#8d8a83;background:#26262a;border-radius:.5em;cursor:pointer;user-select:none;-webkit-user-select:none}
+.btn.on{background:#3a3a40;color:#d6d2c9}
+.tr{display:block;margin:.2em 0 1.2em;padding-left:.8em;border-left:2px solid #4a4a52;color:#a39f96;font-style:italic;user-select:none;-webkit-user-select:none}
+.tr div{margin:0 0 .35em}
+section.duo{display:grid;grid-template-columns:var(--w,38vw) 14px minmax(0,1fr);gap:0;align-items:start;padding:3vh 1.2vw 3vh 1.2vw}
+section.duo .col{position:sticky;top:0}
+section.duo .col img{display:block;width:100%;height:auto;border-radius:8px;user-select:none;-webkit-user-select:none;-webkit-user-drag:none}
+section.duo .sep{position:sticky;top:0;height:94vh;cursor:col-resize;touch-action:none;display:flex;justify-content:center}
+section.duo .sep::before{content:"";width:3px;height:100%;background:#4a4a52;border-radius:2px;transition:background .15s,width .15s}
+section.duo .sep:hover::before,section.duo .sep.on::before{background:#8d8a83;width:5px}
+section.duo article{margin:0;max-width:none;padding:0 1.5vw}
+body.drag{cursor:col-resize;user-select:none;-webkit-user-select:none}
+
+.stage{position:relative}
+.stage img{cursor:pointer}
+.nav{position:absolute;top:50%;width:2.6em;height:2.6em;margin-top:-1.3em;border:0;border-radius:50%;background:rgba(28,28,30,.72);color:#d6d2c9;font-size:18px;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.nav{opacity:.7;transition:opacity .15s}.nav:hover{opacity:1;background:rgba(58,58,64,.92)}
+section.duo.fin{--w:40vw}
+.sl{margin:1.4em 0 .5em;color:#c8ee4a;font-size:.62em;letter-spacing:.02em;cursor:pointer}
+.sl:first-of-type{margin-top:0}
+.pass{color:#8d8a83;font-style:italic}
+.nav svg{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.nav.prev{left:.6em}.nav.next{right:.6em}
+.chrono{flex-wrap:wrap;display:flex;align-items:center;gap:14px;margin-top:2vh;padding:0 4px}
+.chrono span{flex:1;font:700 clamp(40px,4.6vw,72px)/1 ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums;color:#d6d2c9;user-select:none}
+.chrono span.run{color:#c8ee4a}
+.chrono button{font:600 17px system-ui,sans-serif;padding:.7em 1.3em;border:0;border-radius:.6em;background:#3a3a40;color:#d6d2c9;cursor:pointer}
+.chrono button:hover{background:#4a4a52}
+.bar{position:relative;flex:0 0 100%;height:8px;margin-top:6px;border-radius:4px;background:#3a3a40}.bar i{display:block;height:100%;width:0;border-radius:4px;background:#c8ee4a}.bar i.over{background:#ff9a3c}.bar b{position:absolute;right:0;top:12px;font:600 14px system-ui,sans-serif;color:#8d8a83}
+button.go.on{background:#c8ee4a;color:#1c1c1e}
+.taille{display:flex;gap:6px;align-items:center;margin-top:2.5vh;padding:0 4px}
+.taille button{font:700 18px system-ui,sans-serif;width:44px;height:40px;border:0;border-radius:9px;background:#3a3a40;color:#d6d2c9;cursor:pointer}
+.taille button:hover{background:#4a4a52}
+.taille span{font:600 15px system-ui,sans-serif;color:#8d8a83;min-width:46px;text-align:center}
+</style></head><body><main id="m"><section lang="fr" class="duo fin"><div class="col"><div class="stage" data-imgs="img/s01.jpg,img/s02.jpg,img/s03.jpg,img/s04.jpg,img/s05.jpg,img/s06.jpg,img/s07.jpg,img/s08.jpg,img/s09.jpg,img/s10.jpg,img/s11.jpg,img/s12.jpg,img/s13.jpg,img/s14.jpg,img/s15.jpg,img/s16.jpg"><img src="img/s01.jpg" alt=""><button class="nav prev" aria-label="Slide précédente"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="nav next" aria-label="Slide suivante"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div><div class="chrono" data-cible="600"><span>0:00</span><button class="go">Démarrer</button><button class="rs">Reset</button><div class="bar"><i></i><b>10:00</b></div></div></div><div class="sep"></div><article data-k="tesla-textes-v1"><h1>Oral Tesla</h1><p class="sl" data-i="0"><b>Slide 1 · Projet numérique Tesla</b></p><p>Bonjour à tous. Nous sommes Romane, Yoan et moi, et nous allons vous présenter notre projet numérique du début à la fin.</p><p>Notre fil rouge, c'est le Roadster de deuxième génération de Tesla, présenté en octobre 2026. Pour chaque mission, nous montrons ce que nous avons produit, l'outil utilisé et une capture comme justificatif.</p><p>Et chaque document source s'ouvre d'un clic depuis la slide, si vous voulez vérifier un détail.</p><p class="sl" data-i="1"><b>Slide 2 · Trois missions, un même produit</b></p><p>Le projet tient en trois missions qui s'enchaînent. La première, c'est communiquer : nous avons choisi Tesla et son Roadster, puis nous avons construit plusieurs supports avec des outils différents.</p><p>La deuxième, c'est analyser : une base de données Excel sur quatorze concurrents, et un dossier d'information pour des salariés. La troisième, c'est décider : une étude pour savoir si Tesla France doit s'équiper d'un PGI, c'est-à-dire d'un progiciel de gestion intégré.</p><p>Les trois missions s'enchaînent autour du même produit. Romane commence par la mission 1.</p><p class="sl" data-i="2"><b>Slide 3 · Mission 1 : qui a fait quoi, avec quel outil</b></p><p>Pour la mission 1, le sujet nous demandait de choisir une entreprise connue et de promouvoir un produit avec des outils numériques différents, en sachant justifier chaque choix. Nous avons pris Tesla et le Roadster.</p><p>Sofian est responsable du groupe, Yoan et moi sommes assistants. Voici la répartition.</p><p>Yoan a fait le flyer, sur Canva. J'ai fait le dépliant, également sur Canva.</p><p>Sofian a fait le Prezi, pour la présentation animée, et le site vitrine, avec Claude. Le document de répartition et la synthèse de présentation de Tesla sont ouverts ici.</p><p class="sl" data-i="3"><b>Slide 4 · Le flyer, une offre à 5 %</b></p><p>Le flyer, c'est moi qui l'ai réalisé, sur Canva. Le sujet demandait une publicité sobre, à distribuer à la sortie des magasins, avec une offre promotionnelle de 5 % sur présentation du flyer.</p><p>Au recto, l'accroche « Le futur prend son envol » et le visuel du Roadster. Au verso, quatre atouts du produit et l'offre à moins 5 %, bien visible.</p><p>Canva est l'outil que le sujet demande pour le flyer, et nous avons gardé la même charte noir, blanc et rouge sur tous les supports. Le document est ouvert ici si vous voulez le voir en détail.</p><p class="sl" data-i="4"><b>Slide 5 · Le dépliant en six volets</b></p><p>Le dépliant, c'est ma partie. Le sujet demandait une brochure plus détaillée que le flyer, pour des réunions d'information.</p><p>J'ai construit un dépliant à six volets, toujours sur Canva, dans la même charte que le flyer : noir, blanc et rouge. On y trouve la présentation de Tesla, son histoire, ses engagements, ses produits et le contact.</p><p>La capture en bas à gauche montre l'éditeur Canva, avec le design partagé entre nous trois. Un clic l'agrandit.</p><p>Et le document complet s'ouvre avec le bouton.</p><p class="sl" data-i="5"><b>Slide 6 · Le Prezi, un parcours animé</b></p><p>Pour le Prezi, j'ai utilisé l'outil que demandait le sujet, parce que c'est lui qui permet une présentation animée, en parcours, pensée pour les surfaces de magasin. Ici, la vue d'ensemble : on part du Roadster et on avance étape par étape, de l'introduction jusqu'à la réservation.</p><p>À droite, trois diapositives : le Roadster de deuxième génération, la démonstration et les trois versions. Le Prezi est en ligne, et le document remis avec ses captures s'ouvre avec le second bouton.</p><p>Un clic sur une capture l'agrandit.</p><p class="sl" data-i="6"><b>Slide 7 · Le site vitrine, trois pages</b></p><p>Le site vitrine compte trois pages : l'accueil, la fiche produit et le contact. Le sujet cite Google Sites.</p><p>Nous avons écrit le site en HTML, avec Claude, en gardant la même charte noir, blanc et rouge que les autres supports. Il est publié en ligne, et vous pouvez l'ouvrir avec le premier bouton.</p><p>Le second ouvre le document remis, avec le lien et les captures. Sur la fiche produit, le prix affiché est celui évoqué par la presse, 200 000 dollars, avec la mention que Tesla n'a pas publié de tarif officiel.</p><p>C'est la même hypothèse que dans notre fichier Excel.</p><p class="sl" data-i="7"><b>Slide 8 · Mission 2 : la base des concurrents</b></p><p>Mission 2, première partie : la base de données Excel. Le sujet demandait de recenser les concurrents directs et indirects de notre marque.</p><p>Nous avons donc listé le Roadster comme référence, puis quatorze concurrents : huit directs, des voitures électriques, et six indirects, thermiques ou hybrides. Chaque ligne donne l'adresse, le contact, le chiffre d'affaires, le prix et les performances, et surtout sa source, dans la dernière colonne.</p><p>Les cases grisées avec le signe « environ » sont des estimations, pas des chiffres publiés. C'est le cas du prix du Roadster, encadré ici, que Tesla n'a pas annoncé.</p><p>Le classeur s'ouvre avec le bouton, avec ses cinq feuilles.</p><p class="sl" data-i="8"><b>Slide 9 · Les fonctions Excel au travail</b></p><p>La feuille Fonction analyse cette base avec les fonctions d'Excel, et chaque ligne indique la fonction utilisée. NBVAL compte les concurrents, NB.SI sépare les directs des indirects, MOYENNE, MIN, MAX et MEDIANE donnent les prix.</p><p>Plus bas dans la feuille, RECHERCHEV, INDEX et EQUIV retrouvent une entreprise choisie dans une liste. Résultat : un prix moyen d'environ 1,4 million d'euros.</p><p>Avec notre hypothèse de 177 000 euros pour le Roadster, seuls deux concurrents sont moins chers, et quatre sont plus rapides en vitesse maximale. Si vous voulez cliquer sur une cellule, le classeur est ouvert avec le bouton.</p><p class="sl" data-i="9"><b>Slide 10 · L'automatisation : prix, marge, trois ans</b></p><p>Deuxième partie de la mission : l'automatisation. Dans la feuille Automatisation, on saisit des hypothèses, ce sont les cellules jaunes, et tout le reste se calcule seul.</p><p>Avec un prix de 177 000 euros TTC, une TVA de 20 % et un coût de revient de 70 % du prix hors taxes, la marge unitaire est de 30 %. Avec 500, puis 1 000, puis 1 500 véhicules, le chiffre d'affaires atteint 442 millions et demi d'euros sur trois ans.</p><p>Le seuil de rentabilité est de 452 véhicules, avec 20 millions d'euros de frais fixes. Je précise que ces chiffres dépendent de nos hypothèses.</p><p>Ce ne sont pas des données de Tesla.</p><p class="sl" data-i="10"><b>Slide 11 · Mission 2 : le dossier d'information</b></p><p>L'autre partie de la mission 2 est un dossier d'information pour des salariés qui ne sont pas informaticiens. Il explique huit notions du numérique en mots simples : l'antivirus, le commutateur, le Big Data, le Data Mining, l'IA générative, la SSII, le dessin vectoriel et la carte heuristique.</p><p>Chaque fiche donne une définition, le rôle, pourquoi c'est important et un exemple concret. Par exemple, un commutateur relie les appareils d'un même réseau local, alors qu'un routeur relie ce réseau à Internet.</p><p>Une carte heuristique, que vous voyez à droite, relie tous ces termes autour du numérique en entreprise. Le dossier complet est ouvert avec le bouton.</p><p class="sl" data-i="11"><b>Slide 12 · Un PGI pour Tesla France ?</b></p><p>Mission 3 : faut-il équiper Tesla France d'un PGI ? Un PGI, ou ERP en anglais, est un progiciel de gestion intégré : un logiciel standard qui réunit les fonctions de l'entreprise autour d'une seule base de données.</p><p>À gauche de la figure, la situation de départ : chaque service a son outil, et les informations circulent par courriel, par fichier ou par ressaisie, ce qui crée des erreurs et du retard. À droite, avec un PGI, les ventes, la comptabilité, les livraisons, l'atelier et les achats lisent et écrivent dans la même base.</p><p>Le sujet appelle cela l'interopérabilité. Et il y a une raison pressante : depuis le 1er septembre 2026, les grandes entreprises doivent émettre des factures électroniques, ce qui concerne Tesla France.</p><p class="sl" data-i="12"><b>Slide 13 · Le coût sur cinq ans</b></p><p>Pour chiffrer, nous avons comparé deux solutions dont le prix est public : Microsoft Dynamics 365, la solution des grandes entreprises, et Odoo. Nos hypothèses : 250 utilisateurs, soit environ un tiers des salariés, une mise en place égale à une année de licences, 10 % de formation et 30 % de provision pour les aléas.</p><p>Sur cinq ans, Odoo coûte environ 884 000 euros et Dynamics 365 environ 3,6 millions. La différence vient presque entièrement des licences : 44,90 euros contre 182 euros par utilisateur et par mois.</p><p>Dans les deux cas, le coût reste faible comparé au chiffre d'affaires de Tesla France, environ 1,79 milliard d'euros en 2024.</p><p class="sl" data-i="13"><b>Slide 14 · ROI et recommandation</b></p><p>Pour départager les deux solutions, nous avons repris deux indicateurs vus en Business model. Le ROI rapporte le gain net de la première année à l'investissement.</p><p>Le payback est le délai pour récupérer sa mise. Notre hypothèse de gain : deux heures gagnées par semaine et par utilisateur.</p><p>Avec Odoo, l'investissement d'environ 210 000 euros est récupéré en trois mois, pour un ROI de 315 %. Avec Dynamics 365, le ROI de la première année est négatif, moins 46 %, et il faut 22 mois pour être remboursé.</p><p>Nous recommandons donc Odoo, avec Dynamics 365 en solution de repli, et un test d'un mois sur un magasin avant de signer. Le point fragile du calcul reste le temps gagné, qu'il faudrait mesurer après le démarrage.</p><p class="sl" data-i="14"><b>Slide 15 · Construire ou acheter son PGI</b></p><p>Un dernier point nous a marqués : le groupe Tesla n'a pas acheté de PGI. Son ancien directeur informatique explique que ceux du marché n'étaient ni assez rapides ni assez souples, donc Tesla a construit le sien en quatre mois, avec plus de 250 personnes.</p><p>Elle y gagne en liberté, puisque l'outil suit ses besoins, et en indépendance, puisqu'elle ne dépend d'aucun éditeur. Mais une filiale de 500 à 999 salariés n'a pas ces moyens.</p><p>Pour elle, la voie réaliste reste un progiciel du marché, paramétré. Cette mission relie les deux précédentes : les données de la mission 2 trouvent leur place dans un système unique, au service de toute l'entreprise.</p><p>Sofian conclut.</p><p class="sl" data-i="15"><b>Slide 16 · Merci de votre attention</b></p><p>Merci de votre attention. Nous sommes à votre disposition pour vos questions, et tous nos documents sources sont ouverts.</p></article></section></main>
+<script>
+const m=document.getElementById('m');
+const arts=[...document.querySelectorAll('article')];
+function clean(a){const c=a.cloneNode(true);c.querySelectorAll('.btn,.tr').forEach(x=>x.remove());return c.innerHTML}
+function ajouterBoutons(a){
+  a.querySelectorAll('p[data-t]').forEach(p=>{
+    if(p.querySelector('.btn'))return;
+    const b=document.createElement('span');b.className='btn';b.contentEditable='false';b.textContent='FR';
+    b.addEventListener('mousedown',e=>e.preventDefault());
+    b.addEventListener('click',()=>{
+      const ex=p.nextElementSibling;
+      if(ex&&ex.classList.contains('tr')){ex.remove();b.classList.remove('on');return}
+      const d=document.createElement('div');d.className='tr';d.contentEditable='false';
+      p.dataset.t.split('|').forEach(l=>{const r=document.createElement('div');r.textContent=l;d.appendChild(r)});
+      p.after(d);b.classList.add('on');
+    });
+    p.prepend(b);
+  });
+}
+arts.forEach((a,i)=>{
+  const orig=[...a.querySelectorAll('p')].map(p=>p.dataset.t||'');
+  a.contentEditable='true';a.spellcheck=false;
+  const k=a.dataset.k||(i===0?'textes-oraux-0c':'textes-oraux-'+i), v=localStorage.getItem(k);
+  if(v){a.innerHTML=v.replace(/Buenos tardes/g,'Buenas tardes');if(a.closest('section').lang==='en')a.querySelectorAll('p').forEach(p=>p.removeAttribute('data-t'));a.querySelectorAll('p').forEach((p,j)=>{if(!p.dataset.t&&orig[j])p.dataset.t=orig[j]})}
+  ajouterBoutons(a);
+  a.addEventListener('input',()=>{localStorage.setItem(k,clean(a));ajouterBoutons(a)});
+  a.addEventListener('paste',e=>{e.preventDefault();document.execCommand('insertText',false,e.clipboardData.getData('text/plain'))});
+});
+addEventListener('keydown',e=>{
+  const free=document.activeElement===document.body||e.altKey;
+  if(!free)return;
+  if(e.key==='ArrowRight')m.scrollBy({left:innerWidth});
+  if(e.key==='ArrowLeft')m.scrollBy({left:-innerWidth});
+});
+
+document.querySelectorAll('section.duo').forEach(sec=>{
+  const sep=sec.querySelector('.sep'),key='tesla-textes-duo',sv=localStorage.getItem(key);
+  if(sv)sec.style.setProperty('--w',sv);
+  sep.addEventListener('pointerdown',e=>{sep.setPointerCapture(e.pointerId);sep.classList.add('on');document.body.classList.add('drag');e.preventDefault()});
+  sep.addEventListener('pointermove',e=>{
+    if(!sep.hasPointerCapture(e.pointerId))return;
+    const r=sec.getBoundingClientRect(),pad=parseFloat(getComputedStyle(sec).paddingLeft);
+    const w=Math.min(Math.max(e.clientX-r.left-pad-7,140),r.width-pad*2-14-260);
+    sec.style.setProperty('--w',w+'px');
+  });
+  const fin=e=>{sep.classList.remove('on');document.body.classList.remove('drag');const v=sec.style.getPropertyValue('--w');if(v)localStorage.setItem(key,v)};
+  sep.addEventListener('pointerup',fin);sep.addEventListener('pointercancel',fin);
+  sep.addEventListener('dblclick',()=>{sec.style.removeProperty('--w');localStorage.removeItem(key)});
+});
+
+(function(){
+  document.querySelectorAll('.stage').forEach(st=>{
+    const imgs=st.dataset.imgs.split(','),img=st.querySelector('img');let i=0;
+    const show=n=>{i=(n+imgs.length)%imgs.length;img.src=imgs[i]};
+    const sec=st.closest('section'),bl=()=>[...sec.querySelectorAll('.sl')];
+    const aller=n=>{show(n);const b=bl()[i];if(b)sec.scrollTo({top:b.offsetTop-sec.offsetTop-20,behavior:'smooth'})};
+    st.querySelector('.prev').onclick=()=>aller(i-1);
+    st.querySelector('.next').onclick=()=>aller(i+1);
+    img.onclick=()=>aller(i+1);
+    sec.addEventListener('click',e=>{const b=e.target.closest('.sl');if(b)show(+b.dataset.i)});
+    sec.addEventListener('scroll',()=>{const y=sec.scrollTop+sec.clientHeight*.3;let k=-1;bl().forEach((b,j)=>{if(b.offsetTop-sec.offsetTop<=y)k=j});if(k>=0&&k!==i)show(k)});
+  });
+  document.querySelectorAll('.chrono').forEach(c=>{
+    const t=c.querySelector('span'),go=c.querySelector('.go'),bar=c.querySelector('.bar i'),CIBLE=+c.dataset.cible*1000;
+    let acc=0,t0=0,timer=null;
+    const fmt=ms=>{const s=Math.floor(ms/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+    const tick=()=>{const ms=acc+(timer?performance.now()-t0:0);t.textContent=fmt(ms);bar.style.width=Math.min(ms/CIBLE*100,100)+'%';bar.classList.toggle('over',ms>CIBLE)};
+    go.onclick=()=>{
+      if(timer){acc+=performance.now()-t0;clearInterval(timer);timer=null;go.textContent='Reprendre';go.classList.remove('on');t.classList.remove('run')}
+      else{t0=performance.now();timer=setInterval(tick,200);go.textContent='Pause';go.classList.add('on');t.classList.add('run')}
+      tick();
+    };
+    c.querySelector('.rs').onclick=()=>{clearInterval(timer);timer=null;acc=0;go.textContent='Démarrer';go.classList.remove('on');t.classList.remove('run');t.textContent='0:00';bar.style.width='0';bar.classList.remove('over')};
+  });
+})();
+(function(){
+  const K='tesla-textes-fs',r=document.documentElement;
+  document.querySelectorAll('section.duo .col').forEach(c=>{const d=document.createElement('div');d.className='taille';d.innerHTML='<button class="fsm">A−</button><span class="fsv"></span><button class="fsp">A+</button>';c.appendChild(d)});
+  let fs=+localStorage.getItem(K)||0;
+  const appl=()=>{if(fs)r.style.setProperty('--fs',fs+'px');else r.style.removeProperty('--fs');document.querySelectorAll('.fsv').forEach(v=>v.textContent=fs?fs+' px':'auto')};
+  const cur=()=>fs||Math.round(parseFloat(getComputedStyle(document.querySelector('article')).fontSize));
+  const pas=d=>{fs=Math.max(20,Math.min(140,cur()+d));localStorage.setItem(K,fs);appl()};
+  document.querySelectorAll('.taille button').forEach(b=>{b.addEventListener('mousedown',e=>e.preventDefault());b.onclick=()=>pas(b.classList.contains('fsp')?4:-4)});
+  document.querySelectorAll('.fsv').forEach(v=>v.addEventListener('dblclick',()=>{fs=0;localStorage.removeItem(K);appl()}));
+  appl();
+})();
+</script></body></html>
